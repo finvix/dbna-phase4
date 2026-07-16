@@ -75,7 +75,7 @@
     <xmlsec.version>3.0.4</xmlsec.version>
     <wss4j.version>3.0.3</wss4j.version>
     <bctls.version>1.78.1</bctls.version>
-    <log4j.version>2.23.1</log4j.version>
+    <log4j.version>2.25.3</log4j.version>
     <ph-xsds.version>3.0.0</ph-xsds.version>
     <peppol-commons.version>9.3.6</peppol-commons.version>
     <peppol-reporting.version>2.2.5</peppol-reporting.version>
